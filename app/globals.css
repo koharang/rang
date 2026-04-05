@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0047AB;
+  --foreground: #FFFFFF;
+}
+
+body {
+  background-color: #0047AB;
+  color: #FFFFFF;
+  font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+  min-height: 100vh;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
